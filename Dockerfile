@@ -1,7 +1,8 @@
 FROM python:3.11-slim
 
 # Install Node.js 20
-RUN apt-get update && apt-get install -y curl && \
+RUN apt-get update && \
+    apt-get install -y curl gcc pkg-config libcairo2-dev && \
     curl -fsSL https://deb.nodesource.com/setup_20.x | bash - && \
     apt-get install -y nodejs && \
     apt-get clean && rm -rf /var/lib/apt/lists/*
