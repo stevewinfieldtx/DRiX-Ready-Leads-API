@@ -1,0 +1,16 @@
+{
+  "name": "drix-maigret-api",
+  "version": "1.0.0",
+  "description": "DRiX Ready Leads — Maigret OSINT scan API wrapper for individual digital footprint analysis",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
